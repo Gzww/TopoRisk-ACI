@@ -1,0 +1,854 @@
+{
+  "SDWPF_Plateau_1420m": {
+    "dataset_name": "SDWPF_Plateau_1420m",
+    "conformal_fairness": {
+      "P6_Aligned_W720_g003": {
+        "stat": {
+          "Nominal_PICP(%)": 91.08033077377438,
+          "PICP(%)": 90.64530419373892,
+          "ACE(%)": -0.4350265800354549,
+          "Abs_ACE(%)": 0.4350265800354549,
+          "LowViol(%)": 4.149438865918488,
+          "HighViol(%)": 5.205256940342587,
+          "HighRisk_CPICP(%)": 93.17765567765568,
+          "HighRisk_ACE(%)": -1.8223443223443212,
+          "HighRisk_LowViol(%)": 3.47985347985348,
+          "Evening_LowViol(%)": 6.297842727905359,
+          "PINAW(%)": 46.20410669244226,
+          "AIS(%)": 60.35698857645673,
+          "Winkler_Sym(%)": 59.38181601690192,
+          "AIS_15m(%)": 30.581543832006833,
+          "AIS_1h(%)": 55.127063629747674,
+          "AIS_2h(%)": 63.575862111501365,
+          "AIS_4h(%)": 68.17142543691011,
+          "QCR(%)": 0.0,
+          "PBVR(%)": 52.17808623744832,
+          "DM_p_AIS": 0.018074454824401065
+        },
+        "sced": {
+          "Total_Cost($)": 46044975.55855834,
+          "Uncertainty_Risk_Cost($)": 3348565.5400335947,
+          "Fuel_Cost($)": 42696410.01852474,
+          "Reserve_Up_Cost($)": 1135364.1547295023,
+          "Reserve_Dn_Cost($)": 1078662.594755375,
+          "Reserve_Cost($)": 2214026.749484877,
+          "Curtailment_Cost($)": 848345.7392493044,
+          "Shedding_Cost($)": 286193.0512994131,
+          "EENS(MWh)": 513.9527871767704,
+          "Wind_Curtailment(MWh)": 3872.4567225184855,
+          "Shortage_Events": 291,
+          "Corridor_Congestion_Events": 178,
+          "SCED_Solve_ms": 1.2346236266958215,
+          "Scenario_Total_Costs($)": [
+            24489521.838641714,
+            7440677.578953314,
+            6044268.999440948,
+            8070507.141522339
+          ],
+          "DM_p_Cost": 0.01994822095988269
+        }
+      },
+      "NexCP_ExpDecay_2023": {
+        "stat": {
+          "Nominal_PICP(%)": 91.08033077377438,
+          "PICP(%)": 90.48656231541642,
+          "ACE(%)": -0.5937684583579568,
+          "Abs_ACE(%)": 0.5937684583579568,
+          "LowViol(%)": 4.41523922031896,
+          "HighViol(%)": 5.098198464264619,
+          "HighRisk_CPICP(%)": 93.81868131868131,
+          "HighRisk_ACE(%)": -1.181318681318686,
+          "HighRisk_LowViol(%)": 3.2280219780219785,
+          "Evening_LowViol(%)": 5.671537926235212,
+          "PINAW(%)": 47.48214807354612,
+          "AIS(%)": 61.10597590219504,
+          "Winkler_Sym(%)": 60.35635637745289,
+          "AIS_15m(%)": 30.45715698424995,
+          "AIS_1h(%)": 56.26709540328666,
+          "AIS_2h(%)": 64.40430673043963,
+          "AIS_4h(%)": 69.74059214859128,
+          "QCR(%)": 0.0,
+          "PBVR(%)": 52.971795629060836,
+          "DM_p_AIS": 0.00523415824125506
+        },
+        "sced": {
+          "Total_Cost($)": 46074459.96461994,
+          "Uncertainty_Risk_Cost($)": 3378775.6271935552,
+          "Fuel_Cost($)": 42695684.337426394,
+          "Reserve_Up_Cost($)": 1161342.318610947,
+          "Reserve_Dn_Cost($)": 1099419.5948084926,
+          "Reserve_Cost($)": 2260761.9134194395,
+          "Curtailment_Cost($)": 833544.1760635903,
+          "Shedding_Cost($)": 284469.53771052544,
+          "EENS(MWh)": 543.6861290753893,
+          "Wind_Curtailment(MWh)": 3836.238599588581,
+          "Shortage_Events": 311,
+          "Corridor_Congestion_Events": 172,
+          "SCED_Solve_ms": 1.2407250738326858,
+          "Scenario_Total_Costs($)": [
+            24516796.44343012,
+            7443142.965589555,
+            6020044.0049382,
+            8094476.550661934
+          ],
+          "DM_p_Cost": 0.006516259183617534
+        }
+      }
+    },
+    "sensitivity_gamma_aci": {
+      "0.015": {
+        "PICP(%)": 92.62034849379799,
+        "HighRisk_CPICP(%)": 96.68040293040293,
+        "PINAW(%)": 44.79540627311539,
+        "AIS(%)": 55.922561518706196,
+        "Total_Cost($)": 45886789.29993075,
+        "EENS(MWh)": 395.03936710298905
+      },
+      "0.030": {
+        "PICP(%)": 92.46529828706439,
+        "HighRisk_CPICP(%)": 96.6117216117216,
+        "PINAW(%)": 44.355849736538495,
+        "AIS(%)": 56.06017027635003,
+        "Total_Cost($)": 45892720.964929946,
+        "EENS(MWh)": 425.6433586542974
+      },
+      "0.045": {
+        "PICP(%)": 92.38408151210868,
+        "HighRisk_CPICP(%)": 96.63461538461539,
+        "PINAW(%)": 44.15959325527329,
+        "AIS(%)": 55.96631344893891,
+        "Total_Cost($)": 45886059.962520376,
+        "EENS(MWh)": 432.5647530154469
+      },
+      "0.060": {
+        "PICP(%)": 92.38038984051978,
+        "HighRisk_CPICP(%)": 96.63461538461539,
+        "PINAW(%)": 44.0432497540617,
+        "AIS(%)": 55.854561530794825,
+        "Total_Cost($)": 45883128.52602182,
+        "EENS(MWh)": 433.6813370553287
+      }
+    },
+    "sensitivity_cal_window": {
+      "360": {
+        "PICP(%)": 92.65357353809806,
+        "HighRisk_CPICP(%)": 96.93223443223444,
+        "PINAW(%)": 44.93440871933951,
+        "AIS(%)": 56.46057246711321,
+        "Total_Cost($)": 45898701.983627886,
+        "EENS(MWh)": 408.73661882620524
+      },
+      "500": {
+        "PICP(%)": 92.58343177790904,
+        "HighRisk_CPICP(%)": 96.7032967032967,
+        "PINAW(%)": 44.4998126529324,
+        "AIS(%)": 56.16431872581969,
+        "Total_Cost($)": 45892554.592870265,
+        "EENS(MWh)": 417.2798413097891
+      },
+      "720": {
+        "PICP(%)": 92.46529828706439,
+        "HighRisk_CPICP(%)": 96.6117216117216,
+        "PINAW(%)": 44.355849736538495,
+        "AIS(%)": 56.06017027635003,
+        "Total_Cost($)": 45892720.964929946,
+        "EENS(MWh)": 425.6433586542974
+      },
+      "960": {
+        "PICP(%)": 92.443148257531,
+        "HighRisk_CPICP(%)": 96.42857142857143,
+        "PINAW(%)": 44.283725615418696,
+        "AIS(%)": 56.066644283267266,
+        "Total_Cost($)": 45900624.09728389,
+        "EENS(MWh)": 435.892838203291
+      }
+    },
+    "sensitivity_modal_count_Km": {
+      "2": {
+        "Silhouette": 0.23916775468123527,
+        "PICP(%)": 91.43901358535145,
+        "HighRisk_CPICP(%)": 95.03205128205127,
+        "PINAW(%)": 43.77315418857067,
+        "AIS(%)": 56.95931150505576,
+        "Total_Cost($)": 45924360.87563212,
+        "EENS(MWh)": 442.7540368502801
+      },
+      "3": {
+        "Silhouette": 0.29327334857720294,
+        "PICP(%)": 92.46529828706439,
+        "HighRisk_CPICP(%)": 96.6117216117216,
+        "PINAW(%)": 44.355849736538495,
+        "AIS(%)": 56.06017027635003,
+        "Total_Cost($)": 45892720.964929946,
+        "EENS(MWh)": 425.6433586542974
+      },
+      "4": {
+        "Silhouette": 0.2879559554770853,
+        "PICP(%)": 91.98168930891907,
+        "HighRisk_CPICP(%)": 96.77197802197803,
+        "PINAW(%)": 44.768179529648876,
+        "AIS(%)": 56.50410010700648,
+        "Total_Cost($)": 45901263.70994317,
+        "EENS(MWh)": 353.7080270191132
+      },
+      "5": {
+        "Silhouette": 0.30886466382790617,
+        "PICP(%)": 91.3947135262847,
+        "HighRisk_CPICP(%)": 97.20695970695971,
+        "PINAW(%)": 43.30479706904681,
+        "AIS(%)": 55.715575370947874,
+        "Total_Cost($)": 45887569.75113751,
+        "EENS(MWh)": 433.0025334119322
+      }
+    },
+    "multi_seed_stability": {
+      "runs": [
+        {
+          "seed": 42,
+          "PICP(%)": 92.46529828706439,
+          "HighRisk_CPICP(%)": 96.6117216117216,
+          "AIS(%)": 56.06017027635003,
+          "Total_Cost($)": 45892720.964929946,
+          "EENS(MWh)": 425.6433586542974
+        },
+        {
+          "seed": 102,
+          "PICP(%)": 92.14412285883049,
+          "HighRisk_CPICP(%)": 97.06959706959707,
+          "AIS(%)": 56.01432331457126,
+          "Total_Cost($)": 45894103.237653755,
+          "EENS(MWh)": 389.94819483157596
+        },
+        {
+          "seed": 202,
+          "PICP(%)": 92.98951565268754,
+          "HighRisk_CPICP(%)": 95.1923076923077,
+          "AIS(%)": 55.93760485022163,
+          "Total_Cost($)": 45906887.006032966,
+          "EENS(MWh)": 333.0914663518276
+        },
+        {
+          "seed": 302,
+          "PICP(%)": 92.22164796219728,
+          "HighRisk_CPICP(%)": 95.28388278388277,
+          "AIS(%)": 55.49344174461901,
+          "Total_Cost($)": 45874381.05452943,
+          "EENS(MWh)": 419.7167436039834
+        },
+        {
+          "seed": 402,
+          "PICP(%)": 92.31024808033077,
+          "HighRisk_CPICP(%)": 97.9624542124542,
+          "AIS(%)": 57.06678254710676,
+          "Total_Cost($)": 45902548.844735,
+          "EENS(MWh)": 286.6312028895724
+        }
+      ],
+      "AIS_mean": 56.11446454657374,
+      "AIS_std": 0.5781077713123162,
+      "HR_CPICP_mean": 96.42399267399267,
+      "HR_CPICP_std": 1.1869930023640307,
+      "Total_Cost_mean": 45894128.22157622,
+      "Total_Cost_std": 12506.249208241683
+    },
+    "zero_retraining_grid_portability": {
+      "Wind_600MW": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 45571871.13158406,
+          "Uncertainty_Risk_Cost($)": 2190211.9496267466,
+          "EENS(MWh)": 439.4891237423679,
+          "Wind_Curtailment(MWh)": 1842.3093846963973,
+          "Corridor_Congestion_Events": 126,
+          "DM_p_Cost": 0.00020146034887680297
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 45562039.11840133,
+          "Uncertainty_Risk_Cost($)": 2177423.12684927,
+          "EENS(MWh)": 333.98413825612727,
+          "Wind_Curtailment(MWh)": 1854.5305750273321,
+          "Corridor_Congestion_Events": 116,
+          "DM_p_Cost": 0.006170821715695607
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 46078243.246883586,
+          "Uncertainty_Risk_Cost($)": 2700134.086883558,
+          "EENS(MWh)": 167.3018440457126,
+          "Wind_Curtailment(MWh)": 1417.5266645647648,
+          "Corridor_Congestion_Events": 13,
+          "DM_p_Cost": 0.0
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 45436809.62838681,
+          "Uncertainty_Risk_Cost($)": 2054970.7619987703,
+          "EENS(MWh)": 283.7622391028651,
+          "Wind_Curtailment(MWh)": 1690.360204633997,
+          "Corridor_Congestion_Events": 105,
+          "DM_p_Cost": null
+        }
+      },
+      "Nominal_900MW": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 46070270.448012434,
+          "Uncertainty_Risk_Cost($)": 3377456.5069489675,
+          "EENS(MWh)": 659.2336856135519,
+          "Wind_Curtailment(MWh)": 3900.162060100039,
+          "Corridor_Congestion_Events": 169,
+          "DM_p_Cost": 0.0006299999338023055
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 46033725.78992681,
+          "Uncertainty_Risk_Cost($)": 3337170.387547157,
+          "EENS(MWh)": 500.976207384191,
+          "Wind_Curtailment(MWh)": 3859.61340862658,
+          "Corridor_Congestion_Events": 169,
+          "DM_p_Cost": 0.02730578434445141
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 46755505.989837654,
+          "Uncertainty_Risk_Cost($)": 4069984.291816315,
+          "EENS(MWh)": 250.9527660685689,
+          "Wind_Curtailment(MWh)": 2782.551251905993,
+          "Corridor_Congestion_Events": 16,
+          "DM_p_Cost": 0.0
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 45892720.964929946,
+          "Uncertainty_Risk_Cost($)": 3197484.9974680417,
+          "EENS(MWh)": 425.6433586542974,
+          "Wind_Curtailment(MWh)": 3792.1666938483654,
+          "Corridor_Congestion_Events": 134,
+          "DM_p_Cost": null
+        }
+      },
+      "Wind_1200MW": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 46690514.105040945,
+          "Uncertainty_Risk_Cost($)": 4666934.681148026,
+          "EENS(MWh)": 878.9782474847358,
+          "Wind_Curtailment(MWh)": 6356.576967024123,
+          "Corridor_Congestion_Events": 195,
+          "DM_p_Cost": 0.001012965070253391
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 46634692.17091329,
+          "Uncertainty_Risk_Cost($)": 4603175.688470337,
+          "EENS(MWh)": 667.9682765122545,
+          "Wind_Curtailment(MWh)": 6234.72081128881,
+          "Corridor_Congestion_Events": 204,
+          "DM_p_Cost": 0.04514926261578467
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 47356839.01515588,
+          "Uncertainty_Risk_Cost($)": 5308603.681895402,
+          "EENS(MWh)": 318.45017785256897,
+          "Wind_Curtailment(MWh)": 3707.218023366972,
+          "Corridor_Congestion_Events": 22,
+          "DM_p_Cost": 4.224704364119702e-09
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 46461320.707288966,
+          "Uncertainty_Risk_Cost($)": 4434473.286295306,
+          "EENS(MWh)": 567.5244782057304,
+          "Wind_Curtailment(MWh)": 6237.519163583513,
+          "Corridor_Congestion_Events": 156,
+          "DM_p_Cost": null
+        }
+      },
+      "Corridor_Tight_85pct": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 46184481.803372145,
+          "Uncertainty_Risk_Cost($)": 3476270.3326407596,
+          "EENS(MWh)": 659.2336856135519,
+          "Wind_Curtailment(MWh)": 4275.74350553512,
+          "Corridor_Congestion_Events": 190,
+          "DM_p_Cost": 0.0012954278161414479
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 46152775.15169939,
+          "Uncertainty_Risk_Cost($)": 3440136.510852837,
+          "EENS(MWh)": 500.976207384191,
+          "Wind_Curtailment(MWh)": 4238.775526977706,
+          "Corridor_Congestion_Events": 192,
+          "DM_p_Cost": 0.03559815454904569
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 46845378.39444623,
+          "Uncertainty_Risk_Cost($)": 4147340.4370533866,
+          "EENS(MWh)": 249.38571009413027,
+          "Wind_Curtailment(MWh)": 3022.4588836480903,
+          "Corridor_Congestion_Events": 24,
+          "DM_p_Cost": 0.0
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 46018256.33038156,
+          "Uncertainty_Risk_Cost($)": 3307916.7939340677,
+          "EENS(MWh)": 425.6433586542974,
+          "Wind_Curtailment(MWh)": 4180.1952978705785,
+          "Corridor_Congestion_Events": 160,
+          "DM_p_Cost": null
+        }
+      },
+      "Corridor_Wide_115pct": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 45985007.278649926,
+          "Uncertainty_Risk_Cost($)": 3297183.7144269934,
+          "EENS(MWh)": 659.2336856135519,
+          "Wind_Curtailment(MWh)": 3691.056941548166,
+          "Corridor_Congestion_Events": 166,
+          "DM_p_Cost": 0.0007280719393645274
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 45952699.98578676,
+          "Uncertainty_Risk_Cost($)": 3260938.4648110024,
+          "EENS(MWh)": 500.976207384191,
+          "Wind_Curtailment(MWh)": 3661.460499839675,
+          "Corridor_Congestion_Events": 166,
+          "DM_p_Cost": 0.025747344028044128
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 46671406.40500385,
+          "Uncertainty_Risk_Cost($)": 3990408.0067022196,
+          "EENS(MWh)": 250.9527660685689,
+          "Wind_Curtailment(MWh)": 2578.451567928227,
+          "Corridor_Congestion_Events": 15,
+          "DM_p_Cost": 0.0
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 45810129.524970174,
+          "Uncertainty_Risk_Cost($)": 3119557.334592054,
+          "EENS(MWh)": 425.6433586542974,
+          "Wind_Curtailment(MWh)": 3589.3780614398,
+          "Corridor_Congestion_Events": 131,
+          "DM_p_Cost": null
+        }
+      }
+    },
+    "elapsed_sec": 748.2973369999963
+  },
+  "NREL_Rocky_2800m": {
+    "dataset_name": "NREL_Rocky_2800m",
+    "conformal_fairness": {
+      "P6_Aligned_W720_g003": {
+        "stat": {
+          "Nominal_PICP(%)": 90.99896633195512,
+          "PICP(%)": 90.60838747784997,
+          "ACE(%)": -0.3905788541051436,
+          "Abs_ACE(%)": 0.3905788541051436,
+          "LowViol(%)": 7.014176018901358,
+          "HighViol(%)": 2.377436503248671,
+          "HighRisk_CPICP(%)": 96.72872340425532,
+          "HighRisk_ACE(%)": 1.7287234042553479,
+          "HighRisk_LowViol(%)": 2.367021276595745,
+          "Evening_LowViol(%)": 7.041049030786774,
+          "PINAW(%)": 37.019903619087806,
+          "AIS(%)": 51.18702483400917,
+          "Winkler_Sym(%)": 48.946940382123664,
+          "AIS_15m(%)": 12.516616726231641,
+          "AIS_1h(%)": 33.45414220222673,
+          "AIS_2h(%)": 50.18334586918933,
+          "AIS_4h(%)": 78.85983425130013,
+          "QCR(%)": 0.0,
+          "PBVR(%)": 37.415091553455404,
+          "DM_p_AIS": 0.018835987206166416
+        },
+        "sced": {
+          "Total_Cost($)": 41063467.209883474,
+          "Uncertainty_Risk_Cost($)": 2454433.752938626,
+          "Fuel_Cost($)": 38609033.45694485,
+          "Reserve_Up_Cost($)": 941569.1852620684,
+          "Reserve_Dn_Cost($)": 821694.6680998965,
+          "Reserve_Cost($)": 1763263.853361965,
+          "Curtailment_Cost($)": 181760.50780767348,
+          "Shedding_Cost($)": 509409.3917689874,
+          "EENS(MWh)": 1464.9798368888244,
+          "Wind_Curtailment(MWh)": 848.3480789053308,
+          "Shortage_Events": 444,
+          "Corridor_Congestion_Events": 28,
+          "SCED_Solve_ms": 1.7156210277619501,
+          "Scenario_Total_Costs($)": [
+            21365905.19595808,
+            6735411.383836763,
+            6810675.126685971,
+            6151475.503402622
+          ],
+          "DM_p_Cost": 0.015337381224948543
+        }
+      },
+      "NexCP_ExpDecay_2023": {
+        "stat": {
+          "Nominal_PICP(%)": 90.99896633195512,
+          "PICP(%)": 90.43487891317187,
+          "ACE(%)": -0.5640874187832452,
+          "Abs_ACE(%)": 0.5640874187832452,
+          "LowViol(%)": 7.198759598346132,
+          "HighViol(%)": 2.3663614884819846,
+          "HighRisk_CPICP(%)": 96.62234042553192,
+          "HighRisk_ACE(%)": 1.6223404255319451,
+          "HighRisk_LowViol(%)": 2.473404255319149,
+          "Evening_LowViol(%)": 6.8985176738882545,
+          "PINAW(%)": 37.41758553021606,
+          "AIS(%)": 51.75393796877662,
+          "Winkler_Sym(%)": 49.879105884882804,
+          "AIS_15m(%)": 12.541586321493183,
+          "AIS_1h(%)": 34.09614193696999,
+          "AIS_2h(%)": 51.40951374028539,
+          "AIS_4h(%)": 78.77724775512026,
+          "QCR(%)": 0.0,
+          "PBVR(%)": 37.93561724748966,
+          "DM_p_AIS": 0.005898650048187792
+        },
+        "sced": {
+          "Total_Cost($)": 41073398.611603536,
+          "Uncertainty_Risk_Cost($)": 2466819.4265997475,
+          "Fuel_Cost($)": 38606579.185003795,
+          "Reserve_Up_Cost($)": 949055.0410808212,
+          "Reserve_Dn_Cost($)": 826651.4005397146,
+          "Reserve_Cost($)": 1775706.4416205357,
+          "Curtailment_Cost($)": 176053.2509107064,
+          "Shedding_Cost($)": 515059.73406850547,
+          "EENS(MWh)": 1566.3859237061188,
+          "Wind_Curtailment(MWh)": 837.8663765574873,
+          "Shortage_Events": 460,
+          "Corridor_Congestion_Events": 34,
+          "SCED_Solve_ms": 1.6812790313051622,
+          "Scenario_Total_Costs($)": [
+            21389329.75203616,
+            6744431.138302453,
+            6789337.113713049,
+            6150300.60755181
+          ],
+          "DM_p_Cost": 0.0028226364785134406
+        }
+      }
+    },
+    "sensitivity_gamma_aci": {
+      "0.015": {
+        "PICP(%)": 91.8857058476078,
+        "HighRisk_CPICP(%)": 97.57978723404256,
+        "PINAW(%)": 36.701632592972615,
+        "AIS(%)": 46.3409864844004,
+        "Total_Cost($)": 40876019.35094644,
+        "EENS(MWh)": 919.7643220056146
+      },
+      "0.030": {
+        "PICP(%)": 91.7269639692853,
+        "HighRisk_CPICP(%)": 97.31382978723404,
+        "PINAW(%)": 35.588443063389086,
+        "AIS(%)": 45.675158529146714,
+        "Total_Cost($)": 40854998.54521631,
+        "EENS(MWh)": 960.981167598539
+      },
+      "0.045": {
+        "PICP(%)": 91.5534554046072,
+        "HighRisk_CPICP(%)": 97.15425531914894,
+        "PINAW(%)": 35.16657424342945,
+        "AIS(%)": 45.38242305833248,
+        "Total_Cost($)": 40848503.049877554,
+        "EENS(MWh)": 976.5803531889993
+      },
+      "0.060": {
+        "PICP(%)": 91.4648552864737,
+        "HighRisk_CPICP(%)": 96.99468085106383,
+        "PINAW(%)": 34.93921295135037,
+        "AIS(%)": 45.18466124417896,
+        "Total_Cost($)": 40844405.82452868,
+        "EENS(MWh)": 976.2680764653556
+      }
+    },
+    "sensitivity_cal_window": {
+      "360": {
+        "PICP(%)": 91.5645304193739,
+        "HighRisk_CPICP(%)": 96.88829787234042,
+        "PINAW(%)": 35.61024288135666,
+        "AIS(%)": 45.604016874261454,
+        "Total_Cost($)": 40861583.38077544,
+        "EENS(MWh)": 987.7693030761945
+      },
+      "500": {
+        "PICP(%)": 91.68635558180745,
+        "HighRisk_CPICP(%)": 96.99468085106383,
+        "PINAW(%)": 35.52672577191918,
+        "AIS(%)": 45.633271464160686,
+        "Total_Cost($)": 40855077.53770444,
+        "EENS(MWh)": 972.3573315091876
+      },
+      "720": {
+        "PICP(%)": 91.7269639692853,
+        "HighRisk_CPICP(%)": 97.31382978723404,
+        "PINAW(%)": 35.588443063389086,
+        "AIS(%)": 45.675158529146714,
+        "Total_Cost($)": 40854998.54521631,
+        "EENS(MWh)": 960.981167598539
+      },
+      "960": {
+        "PICP(%)": 91.64943886591848,
+        "HighRisk_CPICP(%)": 97.3404255319149,
+        "PINAW(%)": 35.608916716498676,
+        "AIS(%)": 46.00696096024594,
+        "Total_Cost($)": 40864252.96151112,
+        "EENS(MWh)": 1013.3067744198938
+      }
+    },
+    "sensitivity_modal_count_Km": {
+      "2": {
+        "Silhouette": 0.3769099890780177,
+        "PICP(%)": 90.98124630832841,
+        "HighRisk_CPICP(%)": 97.23404255319149,
+        "PINAW(%)": 35.73027582044304,
+        "AIS(%)": 45.35179676512453,
+        "Total_Cost($)": 40865325.881178334,
+        "EENS(MWh)": 1001.0978901736785
+      },
+      "3": {
+        "Silhouette": 0.252153694818685,
+        "PICP(%)": 91.7269639692853,
+        "HighRisk_CPICP(%)": 97.31382978723404,
+        "PINAW(%)": 35.588443063389086,
+        "AIS(%)": 45.675158529146714,
+        "Total_Cost($)": 40854998.54521631,
+        "EENS(MWh)": 960.981167598539
+      },
+      "4": {
+        "Silhouette": 0.32397244620816573,
+        "PICP(%)": 91.5534554046072,
+        "HighRisk_CPICP(%)": 97.26063829787233,
+        "PINAW(%)": 35.530803560725616,
+        "AIS(%)": 45.106718173370375,
+        "Total_Cost($)": 40848499.411972895,
+        "EENS(MWh)": 950.8414211749553
+      },
+      "5": {
+        "Silhouette": 0.23573567831239847,
+        "PICP(%)": 90.81512108682813,
+        "HighRisk_CPICP(%)": 96.56914893617021,
+        "PINAW(%)": 35.353590199132306,
+        "AIS(%)": 45.53800553890749,
+        "Total_Cost($)": 40881948.90821484,
+        "EENS(MWh)": 1007.5221713365611
+      }
+    },
+    "multi_seed_stability": {
+      "runs": [
+        {
+          "seed": 42,
+          "PICP(%)": 91.7269639692853,
+          "HighRisk_CPICP(%)": 97.31382978723404,
+          "AIS(%)": 45.675158529146714,
+          "Total_Cost($)": 40854998.54521631,
+          "EENS(MWh)": 960.981167598539
+        },
+        {
+          "seed": 102,
+          "PICP(%)": 90.51609568812758,
+          "HighRisk_CPICP(%)": 96.4095744680851,
+          "AIS(%)": 44.4724450605271,
+          "Total_Cost($)": 40873401.32566329,
+          "EENS(MWh)": 881.185286627772
+        },
+        {
+          "seed": 202,
+          "PICP(%)": 91.25443000590667,
+          "HighRisk_CPICP(%)": 98.13829787234043,
+          "AIS(%)": 45.30079389336644,
+          "Total_Cost($)": 40893133.83103429,
+          "EENS(MWh)": 793.0432543030649
+        },
+        {
+          "seed": 302,
+          "PICP(%)": 90.71544595392794,
+          "HighRisk_CPICP(%)": 96.51595744680851,
+          "AIS(%)": 45.10780037747283,
+          "Total_Cost($)": 40876448.66373676,
+          "EENS(MWh)": 955.1533300330366
+        },
+        {
+          "seed": 402,
+          "PICP(%)": 90.23552864737154,
+          "HighRisk_CPICP(%)": 96.72872340425532,
+          "AIS(%)": 46.61787141803923,
+          "Total_Cost($)": 40931255.5802401,
+          "EENS(MWh)": 1121.2830316050417
+        }
+      ],
+      "AIS_mean": 45.43481385571046,
+      "AIS_std": 0.7919033433808237,
+      "HR_CPICP_mean": 97.02127659574468,
+      "HR_CPICP_std": 0.7156183003762645,
+      "Total_Cost_mean": 40885847.58917815,
+      "Total_Cost_std": 28765.81200384473
+    },
+    "zero_retraining_grid_portability": {
+      "Wind_600MW": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 42335358.22413968,
+          "Uncertainty_Risk_Cost($)": 1755683.7532507689,
+          "EENS(MWh)": 1210.5418992924215,
+          "Wind_Curtailment(MWh)": 367.97007217505,
+          "Corridor_Congestion_Events": 11,
+          "DM_p_Cost": 0.03515788950205967
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 42317605.37047302,
+          "Uncertainty_Risk_Cost($)": 1732629.536614574,
+          "EENS(MWh)": 982.1807513493311,
+          "Wind_Curtailment(MWh)": 351.7147920371243,
+          "Corridor_Congestion_Events": 11,
+          "DM_p_Cost": 0.008831922892433619
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 42381855.611490235,
+          "Uncertainty_Risk_Cost($)": 1777919.1338700836,
+          "EENS(MWh)": 65.13171808005805,
+          "Wind_Curtailment(MWh)": 202.22237729421738,
+          "Corridor_Congestion_Events": 5,
+          "DM_p_Cost": 2.1028784775722897e-05
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 42171899.13499888,
+          "Uncertainty_Risk_Cost($)": 1574674.100158762,
+          "EENS(MWh)": 640.6541117323599,
+          "Wind_Curtailment(MWh)": 507.3770208821804,
+          "Corridor_Congestion_Events": 34,
+          "DM_p_Cost": null
+        }
+      },
+      "Nominal_900MW": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 41104003.36794292,
+          "Uncertainty_Risk_Cost($)": 2503788.1726055946,
+          "EENS(MWh)": 1815.8128489386336,
+          "Wind_Curtailment(MWh)": 870.193889138775,
+          "Corridor_Congestion_Events": 28,
+          "DM_p_Cost": 0.03272097665821272
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 41075082.49265548,
+          "Uncertainty_Risk_Cost($)": 2466257.8246899745,
+          "EENS(MWh)": 1473.2711270239963,
+          "Wind_Curtailment(MWh)": 830.5442349049371,
+          "Corridor_Congestion_Events": 30,
+          "DM_p_Cost": 0.008293403818623757
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 41185434.00847193,
+          "Uncertainty_Risk_Cost($)": 2548565.264010642,
+          "EENS(MWh)": 97.6975771200871,
+          "Wind_Curtailment(MWh)": 634.7695762747766,
+          "Corridor_Congestion_Events": 6,
+          "DM_p_Cost": 8.672146123989144e-06
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 40854998.54521631,
+          "Uncertainty_Risk_Cost($)": 2231578.661887861,
+          "EENS(MWh)": 960.981167598539,
+          "Wind_Curtailment(MWh)": 1037.5860405974067,
+          "Corridor_Congestion_Events": 70,
+          "DM_p_Cost": null
+        }
+      },
+      "Wind_1200MW": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 40173443.629775956,
+          "Uncertainty_Risk_Cost($)": 3399949.7176359957,
+          "EENS(MWh)": 2420.621402956617,
+          "Wind_Curtailment(MWh)": 1896.4122202730277,
+          "Corridor_Congestion_Events": 62,
+          "DM_p_Cost": 0.03292112527412727
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 40138045.4134839,
+          "Uncertainty_Risk_Cost($)": 3347561.4336802103,
+          "EENS(MWh)": 1964.3615026986627,
+          "Wind_Curtailment(MWh)": 1813.0050107354903,
+          "Corridor_Congestion_Events": 62,
+          "DM_p_Cost": 0.009309058331608333
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 40246800.45649011,
+          "Uncertainty_Risk_Cost($)": 3416593.260189999,
+          "EENS(MWh)": 130.26343616011613,
+          "Wind_Curtailment(MWh)": 1418.850322903458,
+          "Corridor_Congestion_Events": 8,
+          "DM_p_Cost": 3.8957907039227635e-05
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 39839187.76229946,
+          "Uncertainty_Risk_Cost($)": 3039312.4162942017,
+          "EENS(MWh)": 1281.3082234647195,
+          "Wind_Curtailment(MWh)": 2147.5504883722824,
+          "Corridor_Congestion_Events": 107,
+          "DM_p_Cost": null
+        }
+      },
+      "Corridor_Tight_85pct": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 41242152.13884747,
+          "Uncertainty_Risk_Cost($)": 2564918.208934908,
+          "EENS(MWh)": 1815.8128489386336,
+          "Wind_Curtailment(MWh)": 1118.1083688893755,
+          "Corridor_Congestion_Events": 49,
+          "DM_p_Cost": 0.045142470633438125
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 41204544.59930937,
+          "Uncertainty_Risk_Cost($)": 2517036.9799724678,
+          "EENS(MWh)": 1473.2711270239963,
+          "Wind_Curtailment(MWh)": 1031.1785394010183,
+          "Corridor_Congestion_Events": 51,
+          "DM_p_Cost": 0.020098355933476086
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 41318915.776394576,
+          "Uncertainty_Risk_Cost($)": 2600931.698547752,
+          "EENS(MWh)": 97.6975771200871,
+          "Wind_Curtailment(MWh)": 843.730558186575,
+          "Corridor_Congestion_Events": 7,
+          "DM_p_Cost": 3.26068372338284e-05
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 41011873.2248763,
+          "Uncertainty_Risk_Cost($)": 2312451.833239605,
+          "EENS(MWh)": 960.981167598539,
+          "Wind_Curtailment(MWh)": 1358.269047371921,
+          "Corridor_Congestion_Events": 93,
+          "DM_p_Cost": null
+        }
+      },
+      "Corridor_Wide_115pct": {
+        "P5: Split-CQR": {
+          "Total_Cost($)": 41068913.91551322,
+          "Uncertainty_Risk_Cost($)": 2482964.362517669,
+          "EENS(MWh)": 1815.8128489386336,
+          "Wind_Curtailment(MWh)": 783.8181071075883,
+          "Corridor_Congestion_Events": 18,
+          "DM_p_Cost": 0.03287079211254973
+        },
+        "P6: Standard-ACI": {
+          "Total_Cost($)": 41045514.725489646,
+          "Uncertainty_Risk_Cost($)": 2451159.1021357533,
+          "EENS(MWh)": 1473.2711270239963,
+          "Wind_Curtailment(MWh)": 765.3527128059471,
+          "Corridor_Congestion_Events": 20,
+          "DM_p_Cost": 0.006992035204725355
+        },
+        "P7: Box-RO SCED": {
+          "Total_Cost($)": 41152077.92180783,
+          "Uncertainty_Risk_Cost($)": 2529194.399223135,
+          "EENS(MWh)": 97.6975771200871,
+          "Wind_Curtailment(MWh)": 557.1507225610102,
+          "Corridor_Congestion_Events": 6,
+          "DM_p_Cost": 7.810415619147193e-06
+        },
+        "TopoRisk-ACI": {
+          "Total_Cost($)": 40820173.34851864,
+          "Uncertainty_Risk_Cost($)": 2209485.1080243923,
+          "EENS(MWh)": 960.981167598539,
+          "Wind_Curtailment(MWh)": 945.1566778232311,
+          "Corridor_Congestion_Events": 54,
+          "DM_p_Cost": null
+        }
+      }
+    },
+    "elapsed_sec": 734.696597400005
+  }
+}

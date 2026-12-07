@@ -1,0 +1,27 @@
+ACADEMIC PEER-REVIEW & REPRODUCIBILITY EVALUATION LICENSE
+(TopoRisk-ACI Companion Repository — Peer-Review Stage)
+
+Copyright (c) 2026 TopoRisk-ACI Contributors. All rights reserved during peer review.
+
+1. PEER-REVIEW EVALUATION GRANT
+   Journal editors, associate editors, and invited peer reviewers evaluating the
+   companion manuscript ("Topological-Risk-Driven Modal Conformal Prediction and
+   Asymmetric Reserve-Aligned Interval Forecasting for Mountainous Wind Power
+   Dispatch") are granted unrestricted permission to download, inspect, execute,
+   and audit all source code, data slices, and verification results in this
+   repository for academic peer-review and reproducibility assessment.
+
+2. PRE-PUBLICATION RESTRICTIONS
+   While the companion manuscript remains under peer review, no part of this
+   software, curated anchor data slices, or dispatch benchmark suite may be
+   commercially exploited, republished, or redistributed in derivative repositories
+   without prior written authorization from the authors.
+
+3. AUTOMATIC OPEN-SOURCE TRANSITION UPON PUBLICATION
+   Upon formal acceptance and publication of the companion article, this repository
+   will transition to the standard permissive MIT Open-Source License (v1.0.0)
+   alongside the complete 90-day multi-site benchmark archives.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
